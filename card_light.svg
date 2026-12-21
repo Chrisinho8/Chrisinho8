@@ -77,27 +77,23 @@
 <text class="art" x="22" y="484.7" textLength="418">            *O#%8OOO888%%%%%OOXXO%%#######@##@@#@@@@%#@%XcccxccxXO%%##%#%%%%%%%%888OOOO8@#%%%%#@@x                  </text>
 <text class="art" x="22" y="490.8" textLength="418">         zO88O8O8888888%%%%##OXO8%%%%%%####@@@@@@@#%8@@@@@@@#%#@#%%%%%%%%%%%%%%%%888OXO@@##%%#%%%8%#X+              </text>
 <text class="art" x="22" y="496.9" textLength="418">    ox88OOXOOOO888%%%8%%%%#%#%O888888%%%%#######%%#O@@@@o;o@@@#%%%%%%%%%%%%%%%%%%88%OX@@#######%%%%88%@#x           </text>
-<text class="info" x="470" y="32.5" textLength="487.2"><tspan class="text">chris@vienna </tspan><tspan class="dim">─────────────────────────────────────────────</tspan></text>
-<text class="info" x="470" y="51.1" textLength="487.2"><tspan class="key">Role</tspan><tspan class="dim">: ............. </tspan><tspan class="val">Associate Consultant, Data Engineering</tspan></text>
-<text class="info" x="470" y="69.7" textLength="487.2"><tspan class="key">Location</tspan><tspan class="dim">: ................................ </tspan><tspan class="val">Vienna, Austria</tspan></text>
-<text class="info" x="470" y="88.3" textLength="487.2"><tspan class="key">Education</tspan><tspan class="dim">: .......... </tspan><tspan class="val">BSc Business Analytics, VU Amsterdam</tspan></text>
-<text class="info" x="470" y="106.9" textLength="487.2"><tspan class="key">Certified</tspan><tspan class="dim">: ............ </tspan><tspan class="val">Databricks Data Engineer Associate</tspan></text>
-<text class="info" x="470" y="125.5" textLength="487.2"><tspan class="key">Focus</tspan><tspan class="dim">: ............................ </tspan><tspan class="val">ETL/ELT pipelines, RAG</tspan></text>
-<text class="info" x="470" y="144.1" textLength="487.2"><tspan class="key">Speaks</tspan><tspan class="dim">: .................... </tspan><tspan class="val">German (native), English (C1)</tspan></text>
-<text class="info" x="470" y="181.3" textLength="487.2"><tspan class="text">Stack </tspan><tspan class="dim">────────────────────────────────────────────────────</tspan></text>
-<text class="info" x="470" y="199.9" textLength="487.2"><tspan class="key">Languages</tspan><tspan class="dim">: ...................... </tspan><tspan class="val">Python, SQL, Scala, Java</tspan></text>
-<text class="info" x="470" y="218.5" textLength="487.2"><tspan class="key">Data</tspan><tspan class="dim">: ......... </tspan><tspan class="val">Databricks, PySpark, Spark SQL, Delta Lake</tspan></text>
-<text class="info" x="470" y="237.1" textLength="487.2"><tspan class="key">Cloud</tspan><tspan class="dim">: ............................................... </tspan><tspan class="val">AWS</tspan></text>
-<text class="info" x="470" y="255.7" textLength="487.2"><tspan class="key">ML</tspan><tspan class="dim">: ................................ </tspan><tspan class="val">scikit-learn, XGBoost</tspan></text>
-<text class="info" x="470" y="274.3" textLength="487.2"><tspan class="key">GenAI</tspan><tspan class="dim">: ............ </tspan><tspan class="val">RAG, Knowledge Graphs, MCP, Claude API</tspan></text>
-<text class="info" x="470" y="292.9" textLength="487.2"><tspan class="key">Tools</tspan><tspan class="dim">: ........................ </tspan><tspan class="val">Git, GitHub, Docker, CI/CD</tspan></text>
-<text class="info" x="470" y="311.5" textLength="487.2"><tspan class="key">Reporting</tspan><tspan class="dim">: ..................... </tspan><tspan class="val">Tableau, Databricks AI/BI</tspan></text>
-<text class="info" x="470" y="348.7" textLength="487.2"><tspan class="text">DACH Job Market Tracker </tspan><tspan class="dim">──────────────────────────────────</tspan></text>
-<text class="info" x="470" y="367.3" textLength="487.2"><tspan class="key">Live postings</tspan><tspan class="dim">: ..................................... </tspan><tspan class="val">3,566</tspan></text>
-<text class="info" x="470" y="385.9" textLength="487.2"><tspan class="key">Employers</tspan><tspan class="dim">: ......................................... </tspan><tspan class="val">1,300</tspan></text>
-<text class="info" x="470" y="404.5" textLength="487.2"><tspan class="key">Refresh</tspan><tspan class="dim">: ............................... </tspan><tspan class="val">daily, Databricks</tspan></text>
-<text class="info" x="470" y="441.7" textLength="487.2"><tspan class="text">GitHub </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></text>
-<text class="info" x="470" y="460.3" textLength="487.2"><tspan class="key">Stars</tspan><tspan class="dim">: ............................................... </tspan><tspan class="val">267</tspan></text>
-<text class="info" x="470" y="478.9" textLength="487.2"><tspan class="key">Repos</tspan><tspan class="dim">: ................................................. </tspan><tspan class="val">5</tspan></text>
-<text class="info" x="470" y="497.5" textLength="487.2"><tspan class="key">Followers</tspan><tspan class="dim">: ............................................ </tspan><tspan class="val">12</tspan></text>
+<text class="info" x="470" y="50.0" textLength="487.2"><tspan class="text">Overview </tspan><tspan class="dim">─────────────────────────────────────────────────</tspan></text>
+<text class="info" x="470" y="71.5" textLength="487.2"><tspan class="key">Role</tspan><tspan class="dim">: ............. </tspan><tspan class="val">Associate Consultant, Data Engineering</tspan></text>
+<text class="info" x="470" y="93.0" textLength="487.2"><tspan class="key">Location</tspan><tspan class="dim">: ................................ </tspan><tspan class="val">Vienna, Austria</tspan></text>
+<text class="info" x="470" y="114.5" textLength="487.2"><tspan class="key">Education</tspan><tspan class="dim">: .......... </tspan><tspan class="val">BSc Business Analytics, VU Amsterdam</tspan></text>
+<text class="info" x="470" y="136.0" textLength="487.2"><tspan class="key">Certified</tspan><tspan class="dim">: ............ </tspan><tspan class="val">Databricks Data Engineer Associate</tspan></text>
+<text class="info" x="470" y="157.5" textLength="487.2"><tspan class="key">Focus</tspan><tspan class="dim">: ............................ </tspan><tspan class="val">ETL/ELT pipelines, RAG</tspan></text>
+<text class="info" x="470" y="179.0" textLength="487.2"><tspan class="key">Speaks</tspan><tspan class="dim">: .................... </tspan><tspan class="val">German (native), English (C1)</tspan></text>
+<text class="info" x="470" y="222.0" textLength="487.2"><tspan class="text">Stack </tspan><tspan class="dim">────────────────────────────────────────────────────</tspan></text>
+<text class="info" x="470" y="243.5" textLength="487.2"><tspan class="key">Languages</tspan><tspan class="dim">: ...................... </tspan><tspan class="val">Python, SQL, Scala, Java</tspan></text>
+<text class="info" x="470" y="265.0" textLength="487.2"><tspan class="key">Data</tspan><tspan class="dim">: ......... </tspan><tspan class="val">Databricks, PySpark, Spark SQL, Delta Lake</tspan></text>
+<text class="info" x="470" y="286.5" textLength="487.2"><tspan class="key">Cloud</tspan><tspan class="dim">: ............................................... </tspan><tspan class="val">AWS</tspan></text>
+<text class="info" x="470" y="308.0" textLength="487.2"><tspan class="key">ML</tspan><tspan class="dim">: ................................ </tspan><tspan class="val">scikit-learn, XGBoost</tspan></text>
+<text class="info" x="470" y="329.5" textLength="487.2"><tspan class="key">GenAI</tspan><tspan class="dim">: ............ </tspan><tspan class="val">RAG, Knowledge Graphs, MCP, Claude API</tspan></text>
+<text class="info" x="470" y="351.0" textLength="487.2"><tspan class="key">Tools</tspan><tspan class="dim">: ........................ </tspan><tspan class="val">Git, GitHub, Docker, CI/CD</tspan></text>
+<text class="info" x="470" y="372.5" textLength="487.2"><tspan class="key">Reporting</tspan><tspan class="dim">: ..................... </tspan><tspan class="val">Tableau, Databricks AI/BI</tspan></text>
+<text class="info" x="470" y="415.5" textLength="487.2"><tspan class="text">GitHub </tspan><tspan class="dim">───────────────────────────────────────────────────</tspan></text>
+<text class="info" x="470" y="437.0" textLength="487.2"><tspan class="key">Stars</tspan><tspan class="dim">: ............................................... </tspan><tspan class="val">267</tspan></text>
+<text class="info" x="470" y="458.5" textLength="487.2"><tspan class="key">Repos</tspan><tspan class="dim">: ................................................. </tspan><tspan class="val">5</tspan></text>
+<text class="info" x="470" y="480.0" textLength="487.2"><tspan class="key">Followers</tspan><tspan class="dim">: ............................................ </tspan><tspan class="val">12</tspan></text>
 </svg>

@@ -1,6 +1,6 @@
 """Builds card_dark.svg and card_light.svg for the profile README.
 
-Edit INFO to change the text. Star, repo, follower and job tracker numbers
+Edit INFO to change the text. Star, repo and follower numbers
 are fetched live; if a request fails the last saved values are used.
 Only the Python standard library is needed.
 """
@@ -12,8 +12,6 @@ from html import escape
 
 HERE = pathlib.Path(__file__).parent
 USER = "Chrisinho8"
-TRACKER = (f"https://raw.githubusercontent.com/{USER}/"
-           "DACH-data-job-market/main/docs/data/meta.json")
 CACHE = HERE / "stats.json"
 
 
@@ -34,22 +32,16 @@ def github_stats():
                          if not r["fork"])}
 
 
-def tracker_stats():
-    meta = fetch(TRACKER)
-    return {"postings": meta["live_postings"], "employers": meta["employers"]}
-
-
 stats = json.loads(CACHE.read_text())
-for source in (github_stats, tracker_stats):
-    try:
-        stats.update(source())
-    except Exception as e:                      # keep the last good numbers
-        print(f"{source.__name__} failed, using saved values: {e}")
+try:
+    stats.update(github_stats())
+except Exception as e:                          # keep the last good numbers
+    print(f"GitHub request failed, using saved values: {e}")
 CACHE.write_text(json.dumps(stats, indent=1) + "\n")
 
 # None = empty line, one string = section title, pair = label and value
 INFO = [
-    "chris@vienna",
+    "Overview",
     ("Role", "Associate Consultant, Data Engineering"),
     ("Location", "Vienna, Austria"),
     ("Education", "BSc Business Analytics, VU Amsterdam"),
@@ -66,11 +58,6 @@ INFO = [
     ("Tools", "Git, GitHub, Docker, CI/CD"),
     ("Reporting", "Tableau, Databricks AI/BI"),
     None,
-    "DACH Job Market Tracker",
-    ("Live postings", f"{stats['postings']:,}"),
-    ("Employers", f"{stats['employers']:,}"),
-    ("Refresh", "daily, Databricks"),
-    None,
     "GitHub",
     ("Stars", f"{stats['stars']:,}"),
     ("Repos", f"{stats['repos']:,}"),
@@ -86,7 +73,7 @@ THEMES = {
 
 W, H = 980, 520
 ART_X, ART_W, ART_LH = 22, 418, 6.1
-INFO_X, INFO_COLS, CW, INFO_LH = 470, 58, 8.4, 18.6
+INFO_X, INFO_COLS, CW, INFO_LH = 470, 58, 8.4, 21.5
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace"
 NB = "\u00a0"                                   # keeps runs of spaces intact
 
