@@ -14,4 +14,4 @@
 
 A dashboard of data and AI job postings in Germany, Austria and Switzerland, refreshed daily by a Databricks pipeline. Over 3,500 listings, broken down by city, role, seniority and tools.
 
-**🔗 [Open the live dashboard](https://chrisinho8.github.io/DACH-data-job-market/)**
+**🔗 [Open the live dashboard](https://chrisinho8.github.io/DACH-data-job-market/)** • **💻 [View the GitHub repo](https://github.com/Chrisinho8/DACH-data-job-market)**
